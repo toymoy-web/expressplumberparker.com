@@ -49,6 +49,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .service-hero-early-call > a { max-inline-size: 100%; }
 .service-hero-early-call > .intake-call-default { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem 1rem; background: #203f50; color: white; border: 2px solid white; border-radius: .5rem; text-decoration: none; font: inherit; font-weight: 700; }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.05rem,1.6vw,1.4rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <div class="topbar"><div class="wrap"><div>Parker · Douglas &amp; Arapahoe County · 5 nearby areas</div><div>Open 24/7 · <b><a href="tel:+13035523896" style="color:inherit;text-decoration:none">(303) 552-3896</a></b></div></div></div>
 <nav><div class="wrap"><a class="logo" href="/"><img alt="Parker Express Plumbing logo" class="logo-img" src="/assets/img/brand/parker-express-plumbing-logo.webp"/></a><div class="navlinks"><a href="/services/">Services</a><a href="/water-heater-installation/">Water Heater Installation</a><a href="/water-heater-repair/">Water Heater Repair</a><a href="/service-area/">Areas</a><a href="/blog/">Blog</a><a class="btn" href="tel:+13035523896" style="font-size:14px;padding:11px 20px">Call Now</a></div></div></nav>
@@ -65,15 +70,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="feature-img"><img alt="Whole-home water filtration system in Parker, CO" fetchpriority="high" height="800" loading="eager" src="/assets/img/service/water-filtration-system.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
 <h2 id="leadsmart-intake-brand-title">Drinking-water filter label</h2>
 <p>iSpring and Waterdrop are examples of under-sink filter brands. For a whole-house system, describe the equipment at the main supply instead. The system type matters more than the label.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">The Parker Factor</div><h2 style="font-size:32px">Why This Happens Here</h2>
 <p>The Denver Basin aquifer system feeding Parker carries a genuinely high mineral load, distinct in source from a limestone-aquifer hard-water market but similar in effect. That mineral content is what drives scale buildup inside water heaters, clogs aerators and showerheads, and shortens the service life of fixtures that were never designed for it. Homeowners in nearby <a href="/highlands-ranch-co/">Highlands Ranch</a> deal with the same underlying conditions.</p>

@@ -49,6 +49,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .service-hero-early-call > a { max-inline-size: 100%; }
 .service-hero-early-call > .intake-call-default { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem 1rem; background: #203f50; color: white; border: 2px solid white; border-radius: .5rem; text-decoration: none; font: inherit; font-weight: 700; }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.05rem,1.6vw,1.4rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <div class="topbar"><div class="wrap"><div>Parker · Douglas &amp; Arapahoe County · 5 nearby areas</div><div>Open 24/7 · <b><a href="tel:+13035523896" style="color:inherit;text-decoration:none">(303) 552-3896</a></b></div></div></div>
 <nav><div class="wrap"><a class="logo" href="/"><img alt="Parker Express Plumbing logo" class="logo-img" src="/assets/img/brand/parker-express-plumbing-logo.webp"/></a><div class="navlinks"><a href="/services/">Services</a><a href="/water-heater-installation/">Water Heater Installation</a><a href="/water-heater-repair/">Water Heater Repair</a><a href="/service-area/">Areas</a><a href="/blog/">Blog</a><a class="btn" href="tel:+13035523896" style="font-size:14px;padding:11px 20px">Call Now</a></div></div></nav>
@@ -65,15 +70,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="feature-img"><img alt="Burst pipe repair in Parker, CO" fetchpriority="high" height="800" loading="eager" src="/assets/img/service/burst-pipe-repair.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-e1" aria-labelledby="leadsmart-intake-e1-title">
 <h2 id="leadsmart-intake-e1-title">Frozen pipes and emergency water shutoff</h2>
 <p>Tell the dispatcher whether a pipe burst, water is still flowing or you need help with the emergency water shutoff. If a line stopped flowing during a freeze, mention it when asking about frozen pipe repair; a split may only become visible as the pipe thaws.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Still dealing with a burst pipe?</strong><p class="body-dispatch-text">Tell us where it burst and whether the water to that line is off.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">The Parker Factor</div><h2 style="font-size:32px">Why This Happens Here</h2>
 <p>Parker's winters bring January lows commonly in the high teens, enough to freeze an exposed or poorly insulated line, particularly in crawlspaces, garages, and exterior hose bibs. At the same time, the region's bentonite-rich clay soil expands when wet and contracts when dry, which puts ongoing mechanical stress on underground joints and connections. A pipe that fails here is often responding to both factors at once, which is why we look at the surrounding run, not just the break itself. Homeowners in nearby <a href="/highlands-ranch-co/">Highlands Ranch</a> deal with the same underlying conditions.</p>
